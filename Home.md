@@ -3,7 +3,7 @@
 ### Digite os comandos na pasta raiz do projeto!
  Primeiro vamos criar um alias para facilitar.
 > aqui nos criamos uma variável temporária em nosso sistema para facilitar a digitação
-1.  `alias fmabh=$pwd"/fmabh.sh"`
+1.  `alias fmabh=$(pwd)"/fmabh.sh"`
 > Aqui é criado uma imagem do docker baseada na ultima imagem Official do NGINX
 2.  `fmabh build `
 > Agora que temos a imagem podemos criar e iniciar o container
